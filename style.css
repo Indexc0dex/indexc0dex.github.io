@@ -1,0 +1,55 @@
+body, html {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente más moderna */
+  height: 100%;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(IMG_8256.jpg) center center no-repeat; /* Asegura que la imagen no se repita */
+  background-size: cover;
+  background-attachment: fixed; /* Para un efecto parallax si la imagen es grande */
+}
+
+.contenedor {
+  text-align: center;
+  padding: 40px; /* Aumenta el padding */
+  background-color: rgba(255, 255, 255, 0.85); /* Fondo blanco semi-transparente */
+  border-radius: 12px; /* Bordes más redondeados */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+  transition: transform 0.3s ease-in-out; /* Transición suave */
+}
+
+.contenedor:hover {
+  transform: scale(1.05); /* Ligeramente más grande al pasar el mouse */
+}
+
+h1 {
+  color: #333; /* Título más oscuro */
+  margin-bottom: 20px;
+  font-size: 2.5em; /* Tamaño más grande */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* Sombra sutil en el texto */
+}
+
+p {
+  color: #555; /* Párrafo un poco más claro */
+  font-size: 1.1em;
+  line-height: 1.6; /* Espaciado entre líneas */
+}
+
+.bontonredireccion {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #727c83; /* Azul más moderno */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px; /* Bordes redondeados */
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Transiciones */
+  font-weight: 600; /* Texto más grueso */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra */
+}
+
+.bontonredireccion:hover {
+  background-color: #0d0f10; /* Azul más oscuro al pasar el mouse */
+  transform: translateY(-2px); /* Se levanta un poco al pasar el mouse */
+}
